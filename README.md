@@ -1,5 +1,3 @@
-# telegram-bots-learning
-Учебный репозиторий по созданию Telegram ботов на Python
 # 🚀 Telegram Bots Learning
 
 Hi, I'm **Kirill** 👋  
